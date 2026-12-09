@@ -1,0 +1,3 @@
+ModelKodu;UrunAdi;Aciklama;Marka;Kategori;StokKodu;Barkod;Stok;AlisFiyati;SatisFiyati;Beden;Renk;Resim1;Resim2
+TEST-2001;Basic Tişört;SENTETİK TEST VERİSİ;Test Marka;Kadın > Tişört;TEST-2001-BYZ-S;8690000000031;3;90,00;199,90;S;Beyaz;https://cdn.example.com/2001-1.jpg;
+TEST-2001;Basic Tişört;SENTETİK TEST VERİSİ;Test Marka;Kadın > Tişört;TEST-2001-BYZ-M;8690000000032;0;90,00;199,90;M;Beyaz;https://cdn.example.com/2001-1.jpg;https://cdn.example.com/2001-2.jpg

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SENTETİK TEST VERİSİ: Gerçek Moda Yakamoz ürünleri DEĞİLDİR. Yalnızca test ortamı içindir. -->
+<Urunler>
+  <Urun>
+    <UrunKartiID>TEST-1001</UrunKartiID>
+    <UrunAdi>Kruvaze Yaka Midi Elbise</UrunAdi>
+    <Aciklama><![CDATA[<p>Viskon kumaş, astarlı.</p><p>Bilgi: www.ornek.com 0532 111 22 33</p>]]></Aciklama>
+    <Marka>Test Marka</Marka>
+    <Kategori>Kadın &gt; Elbise</Kategori>
+    <Resimler><Resim>https://cdn.example.com/test-1001-1.jpg</Resim><Resim>https://cdn.example.com/test-1001-2.jpg</Resim></Resimler>
+    <UrunSecenek>
+      <Secenek><StokKodu>TEST-1001-SYH-S</StokKodu><Barkod>8690000000011</Barkod><StokAdedi>5</StokAdedi><AlisFiyati>250,00</AlisFiyati><SatisFiyati>499,90</SatisFiyati>
+        <EkSecenekOzellik><Ozellik Tanim="Renk" Deger="Siyah"/><Ozellik Tanim="Beden" Deger="S"/></EkSecenekOzellik></Secenek>
+      <Secenek><StokKodu>TEST-1001-SYH-M</StokKodu><Barkod>8690000000012</Barkod><StokAdedi>2</StokAdedi><AlisFiyati>250,00</AlisFiyati><SatisFiyati>499,90</SatisFiyati>
+        <EkSecenekOzellik><Ozellik Tanim="Renk" Deger="Siyah"/><Ozellik Tanim="Beden" Deger="M"/></EkSecenekOzellik></Secenek>
+      <Secenek><StokKodu>TEST-1001-SYH-L</StokKodu><Barkod>8690000000013</Barkod><StokAdedi>0</StokAdedi><AlisFiyati>250,00</AlisFiyati><SatisFiyati>499,90</SatisFiyati>
+        <EkSecenekOzellik><Ozellik Tanim="Renk" Deger="Siyah"/><Ozellik Tanim="Beden" Deger="L"/></EkSecenekOzellik></Secenek>
+    </UrunSecenek>
+  </Urun>
+  <Urun>
+    <UrunKartiID>TEST-1002</UrunKartiID>
+    <UrunAdi>Oversize Triko Kazak</UrunAdi>
+    <Aciklama>Yumuşak dokulu triko.</Aciklama>
+    <Marka>Test Marka</Marka>
+    <Kategori>Kadın &gt; Kazak</Kategori>
+    <Resimler><Resim>https://cdn.example.com/test-1002-1.jpg</Resim></Resimler>
+    <UrunSecenek>
+      <Secenek><StokKodu>TEST-1002-BEJ-STD</StokKodu><Barkod>8690000000021</Barkod><StokAdedi>10</StokAdedi><AlisFiyati>1.180,50</AlisFiyati><SatisFiyati>1.999,00</SatisFiyati>
+        <EkSecenekOzellik><Ozellik Tanim="Renk" Deger="Bej"/><Ozellik Tanim="Beden" Deger="Standart"/></EkSecenekOzellik></Secenek>
+    </UrunSecenek>
+  </Urun>
+</Urunler>
