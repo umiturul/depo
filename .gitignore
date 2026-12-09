@@ -7,3 +7,5 @@ node_modules/
 frontend/.next/
 frontend/out/
 *.log
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts

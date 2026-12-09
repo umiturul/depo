@@ -1,0 +1,47 @@
+# Tek sunucuda tüm sistem: PostgreSQL + Redis + API + Celery (worker+beat) + Panel
+# Kullanım: cp .env.example .env  (değerleri doldurun)  →  docker compose up -d --build
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: entegre
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD gerekli}
+      POSTGRES_DB: entegre
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U entegre"], interval: 5s, retries: 10 }
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      APP_DATABASE_URL: postgresql+psycopg://entegre:${POSTGRES_PASSWORD}@db:5432/entegre
+      APP_REDIS_URL: redis://redis:6379/0
+    volumes: [apidata:/app/data]
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_started } }
+    restart: unless-stopped
+
+  worker:
+    build: ./backend
+    command: celery -A app.worker worker -B --loglevel=info --concurrency=2
+    env_file: .env
+    environment:
+      APP_DATABASE_URL: postgresql+psycopg://entegre:${POSTGRES_PASSWORD}@db:5432/entegre
+      APP_REDIS_URL: redis://redis:6379/0
+    volumes: [apidata:/app/data]
+    depends_on: [api]
+    restart: unless-stopped
+
+  web:
+    build: { context: ./frontend, args: { BACKEND_URL: "http://api:8000" } }
+    ports: ["127.0.0.1:3000:3000"]   # dışarıya HTTPS ters vekil (Caddy/Nginx) üzerinden açın
+    depends_on: [api]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  apidata:
