@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yüzer merdiven duvar bağlantısı</title>
+<meta name="claude:search" content="Yüzer (konsol) merdiven basamağının betonarme duvara bağlantı detayı, aynı detayın 1:100, 1:50, 1:20 ve 1:5 ölçeklerde mimari teknik çizimleri. Plan, kesit ve uygulama detayı; kimyasal ankrajlı çelik çubuk, epoksi ve elastik derz numaralı açıklamalarla gösterilir. Beyaz zemin üzerinde siyah çizgili mimari pafta görünümünde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600&family=Inter:wght@400;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#e9e7e2);--mu:light-dark(#5b5853,#a4a7b6);--ac:light-dark(#1d2bd8,#8f9bff);--ep:light-dark(#aab0ba,#596078);--wv:light-dark(#eef0f6,#161929);--ln:light-dark(#dfe2ea,#262a40);--tn:light-dark(#f3f4f8,#141726)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:24px}
+header,section,footer{max-width:1240px;margin:0 auto;padding:0 20px}
+h1{font:500 clamp(32px,5vw,50px)/1.05 Spectral,Georgia,serif;margin:40px 0 14px}
+.lead{max-width:68ch;font-size:17px;margin:0 0 8px}
+.nb{font-size:13px;color:var(--mu);margin:0}
+.bars{margin:26px 0 6px;display:grid;gap:8px}
+.bars a{display:grid;grid-template-columns:64px minmax(0,1fr) 118px;gap:12px;align-items:center;color:inherit;text-decoration:none;min-height:44px;padding:4px 0;border-radius:4px}
+.bars a:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.bars b{font:600 20px/1 Spectral,serif;color:var(--ac)}
+.tr{height:14px;background:var(--tn)}
+.tr i{display:block;height:100%;background:var(--ink)}
+.bars span{font-size:13px;color:var(--mu)}
+.bh{font-size:13px;color:var(--mu);margin:22px 0 0}
+section.pn{margin-top:44px}
+.ph{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:14px}
+.ph b{font:600 40px/1 Spectral,serif;color:var(--ac)}
+h2{font:500 clamp(22px,3vw,30px)/1.15 Spectral,Georgia,serif;margin:0;flex:1 1 300px}
+h3{font-size:15px;margin:18px 0 6px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;margin-top:18px;align-items:start}
+@media(max-width:920px){.g{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0;border:1px solid var(--ln);padding:12px}
+svg.d{display:block;width:100%;height:auto;margin:auto}
+.tx p{margin:0 0 10px}
+.tx ul{padding-left:18px;margin:0}
+ol.lg{list-style:none;padding:0;margin:0;counter-reset:n}
+ol.lg li{counter-increment:n;display:grid;grid-template-columns:26px 1fr;gap:8px;margin:7px 0;font-size:15px;line-height:1.4}
+ol.lg li::before{content:counter(n);width:22px;height:22px;border:1.5px solid var(--ac);border-radius:50%;color:var(--ac);font:600 12px/19px Inter,sans-serif;text-align:center}
+ol.st{padding-left:20px;margin:0;font-size:15px}
+ol.st li{margin:4px 0}
+footer{margin-top:48px;padding-bottom:40px;font-size:13px;color:var(--mu)}
+svg.d text{font-family:'Archivo Narrow','Arial Narrow',sans-serif;fill:var(--ink);font-size:2.4px}
+svg.d .dt,svg.d .sm{font-size:2.2px}
+.k{fill:none;stroke:var(--ink);stroke-width:.5}
+.v{fill:none;stroke:var(--ink);stroke-width:.25}
+.th{fill:none;stroke:var(--ink);stroke-width:.18}
+.hd{stroke-dasharray:1.2 .7}
+.po{fill:var(--ink)}
+.cc{fill:url(#cc)}.pl{fill:url(#pl)}.wd{fill:url(#wd)}.we{fill:url(#we)}
+.st{fill:var(--ink)}.ep{fill:var(--ep)}.mj{fill:var(--mu)}.wv{fill:var(--wv)}
+.dm{stroke:var(--ink);stroke-width:.15;fill:none}.tk{stroke:var(--ink);stroke-width:.35}
+.ldl{stroke:var(--ac);stroke-width:.2;fill:none}.ldd{fill:var(--ac)}
+.bb{fill:var(--bg);stroke:var(--ac);stroke-width:.25}
+svg.d text.bt{fill:var(--ac);font-weight:600}
+.sl{stroke:var(--ink);stroke-width:.18;stroke-dasharray:4 1 .6 1;fill:none}.sk{stroke:var(--ink);stroke-width:.6}.sa{fill:var(--ink)}
+svg.d text.sx{font-size:3px;font-weight:600}
+.tc{fill:none;stroke:var(--ac);stroke-width:.35}
+svg.d text.tn{fill:var(--ac);font-size:3px;font-weight:600}
+svg.d text.tt{font-size:3.2px;font-weight:600}
+svg.d text.ts{fill:var(--ac)}
+.bf{fill:var(--ink)}.bw{fill:var(--bg);stroke:var(--ink);stroke-width:.15}
+.pt{fill:none;stroke:var(--ink);stroke-width:.12}.pd{fill:var(--ink)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="cc" width="5" height="5" patternUnits="userSpaceOnUse"><path class="pt" d="M0 5L5 0M-1 1L1 -1M4 6L6 4"/><circle class="pd" cx="1.2" cy="1.6" r=".2"/><circle class="pd" cx="3.7" cy="3.9" r=".15"/><path class="pt" d="M3 1.4l.6-.7.5.8z"/></pattern>
+<pattern id="pl" width="1.4" height="1.4" patternUnits="userSpaceOnUse"><circle class="pd" cx=".7" cy=".7" r=".11"/></pattern>
+<pattern id="wd" width="10" height="1.5" patternUnits="userSpaceOnUse"><path class="pt" d="M0 .75C2.5 .3 5 1.2 7.5 .75S10 .75 10 .75"/></pattern>
+<pattern id="we" width="4" height="4" patternUnits="userSpaceOnUse"><circle class="pt" cx="2" cy="2" r="1.3"/><circle class="pt" cx="2" cy="2" r=".5"/></pattern>
+</defs></svg>
+
+<header>
+<h1>Yüzer merdivenin duvara bağlantısı</h1>
+<p class="lead">Her basamak, betonarme perde duvara kimyasal ankrajla 20 cm gömülen iki Ø20 çelik çubuğa geçirilir. Çubuk basamağın içinde kaldığı için bağlantı dışarıdan görünmez. Aynı bağlantı aşağıda dört ölçekte çizildi: ölçek büyüdükçe çizime giren bilgi de artar.</p>
+<p class="nb">Ölçüler örnek bir tasarıma aittir. Çubuk çapı, ankraj derinliği ve duvar kalınlığı statik hesapla doğrulanmalıdır.</p>
+<p class="bh">Kağıtta 1 metre ne kadar yer kaplar:</p>
+<nav class="bars">
+<a href="#s100"><b>1:100</b><div class="tr"><i style="width:5%"></i></div><span>1 m = 10 mm · plan</span></a>
+<a href="#s50"><b>1:50</b><div class="tr"><i style="width:10%"></i></div><span>1 m = 20 mm · kesit</span></a>
+<a href="#s20"><b>1:20</b><div class="tr"><i style="width:25%"></i></div><span>1 m = 50 mm · sistem</span></a>
+<a href="#s5"><b>1:5</b><div class="tr"><i style="width:100%"></i></div><span>1 m = 200 mm · detay</span></a>
+</nav>
+</header>
+
+<section class="pn" id="s100">
+<div class="ph"><b>1:100</b><h2>Plan: merdiven tek bir duvara asılı, altında taşıyıcı yok</h2></div>
+<div class="g"><figure id="f1"></figure>
+<div class="tx">
+<p>Bu ölçekte bağlantı çizilemez, sadece sistem okunur. Duvarlar dolu (poşe), basamaklar ince çizgiyle gösterilir. Plan kesit düzleminin üstünde kalan basamaklar kesik çizgidir.</p>
+<h3>Bu ölçekte görünenler</h3>
+<ul><li>Taşıyıcı duvar ve merdivenin konumu</li><li>15 basamak, 100 cm genişlik, 420 cm uzunluk</li><li>Çıkış yönü ve rıht/basamak oranı</li><li>A-A ve B-B kesit izleri</li></ul>
+</div></div>
+</section>
+
+<section class="pn" id="s50">
+<div class="ph"><b>1:50</b><h2>Kesit A-A: açık rıhtlar ve çubuklar nokta olarak görünür</h2></div>
+<div class="g"><figure id="f2"></figure>
+<div class="tx">
+<p>Kesit basamakların ortasından, duvara bakarak alındı. Basamaklar arasında hiçbir taşıyıcı yok. Ø20 çubuklar kesitte birer nokta olarak görünür; bağlantının nasıl yapıldığı henüz okunmaz.</p>
+<h3>Bu ölçekte görünenler</h3>
+<ul><li>16 rıht × 17,5 cm = 280 cm kat yüksekliği</li><li>15 basamak × 28 cm = 420 cm</li><li>Kotlar ±0,00 ve +2,80, döşemeler poşe</li><li>Basamak kalınlığı 6 cm, basamak başına 2 çubuk</li></ul>
+</div></div>
+</section>
+
+<section class="pn" id="s20">
+<div class="ph"><b>1:20</b><h2>Kesit B-B: çubuk duvara 20 cm, basamağa 70 cm girer</h2></div>
+<div class="g"><figure id="f3"></figure>
+<div class="tx">
+<p>Kesit tek bir basamağı çubuğun ekseninden keser. Malzemeler taranır ve bağlantının mantığı okunur: çelik çubuk konsol gibi çalışır, ahşap onu sarar.</p>
+<ol class="lg">
+<li>İç sıva, 2 cm</li>
+<li>Betonarme perde duvar, 25 cm</li>
+<li>Duvar donatısı (çubuk aralarından geçer)</li>
+<li>Kimyasal ankraj harcı, Ø24 delik, 20 cm derinlik</li>
+<li>Ø20 çelik çubuk, basamak başına 2 adet, L = 92,5 cm</li>
+<li>Elastik derz, 5 mm</li>
+<li>Masif meşe basamak 100 × 28 × 6 cm, Ø22 kanal epoksiyle dolu</li>
+<li>Alttaki basamak (görünüş)</li>
+</ol>
+</div></div>
+</section>
+
+<section class="pn" id="s5">
+<div class="ph"><b>1:5</b><h2>Detay: kimyasal ankraj, epoksi ve 5 mm elastik derz</h2></div>
+<div class="g"><figure id="f4"></figure>
+<div class="tx">
+<p>Uygulama ölçeği: delik çapları, harç türü, donatıyla ilişki ve derz malzemesi. C-C kesiti çubukların basamak içindeki yerini gösterir.</p>
+<ol class="lg">
+<li>Sıva 20 mm (iki yüzde)</li>
+<li>Betonarme perde C30/37, 250 mm</li>
+<li>Yatay donatı Ø10, delmeden önce tarayıcıyla yeri bulunur</li>
+<li>Ø24 delik, 200 mm derinlik, temizlenmiş</li>
+<li>Enjeksiyon harcı (epoksi/vinilester kimyasal ankraj)</li>
+<li>Ø20 paslanmaz çelik çubuk (A4) veya galvanizli S355</li>
+<li>5 mm derz, elastik mastik</li>
+<li>Masif meşe 60 mm, Ø22 × 710 mm kanal, iki bileşenli epoksi</li>
+</ol>
+<h3>Montaj sırası</h3>
+<ol class="st">
+<li>Donatıyı tara, çubuk yerlerini işaretle</li>
+<li>Ø24 deliği 200 mm del</li>
+<li>Deliği üfle, fırçala, tekrar üfle</li>
+<li>Harcı dipten doldur, çubuğu döndürerek yerleştir, kürlenmesini bekle</li>
+<li>Basamağın kanallarına epoksi doldur, basamağı çubuklara geçir</li>
+<li>5 mm derzi mastikle kapat</li>
+</ol>
+</div></div>
+</section>
+
+<footer>Çizimler gerçek ölçeğe göre üretildi; ekranda boyut değişse de her paftadaki çizgi ölçeği geçerlidir. Ölçüler cm (1:100–1:20) ve mm (1:5) cinsindendir.</footer>
+
+<script>
+{
+const K=6;
+const cm=v=>String(+(v/10).toFixed(1)).replace('.',',');
+const mmf=v=>String(Math.round(v));
+const f=n=>+n.toFixed(2);
+const ln=(x1,y1,x2,y2,k)=>`<path d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}" class="${k}"/>`;
+const P=pts=>pts.map((p,i)=>(i?'L':'M')+f(p[0])+' '+f(p[1])).join('');
+function mk(o){
+ const [mt,mr,mb,ml]=o.m,S=o.S,fmt=o.fmt;
+ const W=(o.x1-o.x0)/S+ml+mr,H=(o.z1-o.z0)/S+mt+mb;
+ const X=x=>(x-o.x0)/S+ml,Y=z=>(o.z1-z)/S+mt,L=v=>v/S;
+ const a=[];
+ const c={X,Y,L,
+  r(x,z,w,h,k){a.push(`<rect x="${f(X(x))}" y="${f(Y(z+h))}" width="${f(L(w))}" height="${f(L(h))}" class="${k}"/>`)},
+  l(x1,z1,x2,z2,k){a.push(ln(X(x1),Y(z1),X(x2),Y(z2),k))},
+  pg(pts,k){a.push(`<path d="${P(pts.map(p=>[X(p[0]),Y(p[1])]))}Z" class="${k}"/>`)},
+  ci(x,z,r,k){a.push(`<circle cx="${f(X(x))}" cy="${f(Y(z))}" r="${f(L(r))}" class="${k}"/>`)},
+  arc(x1,z1,r,x2,z2,sw,k){a.push(`<path d="M${f(X(x1))} ${f(Y(z1))}A${f(L(r))} ${f(L(r))} 0 0 ${sw} ${f(X(x2))} ${f(Y(z2))}" class="${k}"/>`)},
+  t(x,z,s,dx=0,dy=0,an='start',k=''){a.push(`<text x="${f(X(x)+dx)}" y="${f(Y(z)+dy)}" text-anchor="${an}" class="${k}">${s}</text>`)},
+  dh(xs,z,off,lb){const y0=Y(z),yl=y0+off,s=Math.sign(off);
+   xs.forEach(x=>{const px=X(x);a.push(ln(px,y0+s*.8,px,yl+s*1.2,'dm'),ln(px-.6,yl+.6,px+.6,yl-.6,'tk'))});
+   a.push(ln(X(xs[0])-1.2,yl,X(xs[xs.length-1])+1.2,yl,'dm'));
+   for(let i=0;i<xs.length-1;i++){const s1=X(xs[i]),s2=X(xs[i+1]),t=(lb&&lb[i])||fmt(xs[i+1]-xs[i]),w=t.length*1.15+1;
+    let tx=(s1+s2)/2,an='middle';
+    if(s2-s1<w){if(i==0){tx=s1-1.5;an='end'}else{tx=s2+1.5;an='start'}}
+    a.push(`<text x="${f(tx)}" y="${f(yl-.8)}" text-anchor="${an}" class="dt">${t}</text>`)}},
+  dv(zs,x,off,lb,up){const x0=X(x),xl=x0+off,s=Math.sign(off);
+   zs.forEach(z=>{const py=Y(z);a.push(ln(x0+s*.8,py,xl+s*1.2,py,'dm'),ln(xl-.6,py+.6,xl+.6,py-.6,'tk'))});
+   a.push(ln(xl,Y(zs[0])+1.2,xl,Y(zs[zs.length-1])-1.2,'dm'));
+   for(let i=0;i<zs.length-1;i++){const p1=Y(zs[i]),p2=Y(zs[i+1]),t=(lb&&lb[i])||fmt(zs[i+1]-zs[i]),w=t.length*1.15+1;
+    let ty=(p1+p2)/2,an='middle';
+    if(p1-p2<w){if(i==0&&!up){ty=p1+1.5;an='end'}else{ty=p2-1.5;an='start'}}
+    a.push(`<text transform="translate(${f(xl-.8)} ${f(ty)}) rotate(-90)" text-anchor="${an}" class="dt">${t}</text>`)}},
+  ld(x,z,bx,bz,n){const x1=X(x),y1=Y(z),x2=X(bx),y2=Y(bz),d=Math.hypot(x2-x1,y2-y1)||1,r=1.9;
+   a.push(ln(x1,y1,x2-(x2-x1)/d*r,y2-(y2-y1)/d*r,'ldl'),`<circle cx="${f(x1)}" cy="${f(y1)}" r=".35" class="ldd"/>`,`<circle cx="${f(x2)}" cy="${f(y2)}" r="${r}" class="bb"/><text x="${f(x2)}" y="${f(y2+.85)}" text-anchor="middle" class="bt">${n}</text>`)},
+  nt(x,z,tx,tz,s){a.push(ln(X(x),Y(z),X(tx),Y(tz),'th'),`<circle cx="${f(X(x))}" cy="${f(Y(z))}" r=".3" class="sa"/>`,`<text x="${f(X(tx)+.6)}" y="${f(Y(tz)+.8)}" class="sm">${s}</text>`)},
+  sec(x1,z1,x2,z2,lab,vx,vy){const p=[[X(x1),Y(z1)],[X(x2),Y(z2)]],dx=p[1][0]-p[0][0],dy=p[1][1]-p[0][1],d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d;
+   a.push(ln(p[0][0],p[0][1],p[1][0],p[1][1],'sl'));
+   [[p[0],1],[p[1],-1]].forEach(([q,s])=>{a.push(ln(q[0],q[1],q[0]+ux*s*3,q[1]+uy*s*3,'sk'),
+    `<path d="M${f(q[0]+ux)} ${f(q[1]+uy)}L${f(q[0]-ux)} ${f(q[1]-uy)}L${f(q[0]+vx*2.2)} ${f(q[1]+vy*2.2)}Z" class="sa"/>`,
+    `<text x="${f(q[0]-ux*s*3.2)}" y="${f(q[1]-uy*s*3.2+1)}" text-anchor="middle" class="sx">${lab}</text>`)})},
+  brk(x1,z1,x2,z2){const p1=[X(x1),Y(z1)],p2=[X(x2),Y(z2)],dx=p2[0]-p1[0],dy=p2[1]-p1[1],d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d,nx=-uy,ny=ux,mx=(p1[0]+p2[0])/2,my=(p1[1]+p2[1])/2;
+   a.push(`<path d="${P([[p1[0]-ux*1.5,p1[1]-uy*1.5],[mx-ux*1.2,my-uy*1.2],[mx-ux*.4+nx*1.6,my-uy*.4+ny*1.6],[mx+ux*.4-nx*1.6,my+uy*.4-ny*1.6],[mx+ux*1.2,my+uy*1.2],[p2[0]+ux*1.5,p2[1]+uy*1.5]])}" class="th"/>`)},
+  lvl(x,z,s){const px=X(x),py=Y(z);a.push(ln(px-1,py,px+11,py,'th'),`<path d="M${f(px+1.5)} ${f(py)}l-1 -1.6h2z" class="sa"/>`,`<text x="${f(px+3.2)}" y="${f(py-.7)}" class="sm">${s}</text>`)},
+  ti(n,name,sc){const y=H-6.5,x=ml;a.push(`<circle cx="${f(x+3)}" cy="${f(y-1.1)}" r="3" class="tc"/><text x="${f(x+3)}" y="${f(y)}" text-anchor="middle" class="tn">${n}</text><text x="${f(x+8)}" y="${f(y-.6)}" class="tt">${name}</text><text x="${f(x+8)}" y="${f(y+2.6)}" class="ts">${sc}</text>`)},
+  bar(step,n,lab){const w=L(step),tot=w*n,x0=W-mr-tot,y=H-8.5;for(let i=0;i<n;i++)a.push(`<rect x="${f(x0+i*w)}" y="${f(y)}" width="${f(w)}" height=".9" class="${i%2?'bw':'bf'}"/>`);
+   a.push(`<text x="${f(x0)}" y="${f(y+3.2)}" text-anchor="middle" class="sm">0</text><text x="${f(x0+tot)}" y="${f(y+3.2)}" text-anchor="middle" class="sm">${lab}</text>`)}
+ };
+ o.build(c);
+ return `<svg class="d" viewBox="0 0 ${f(W)} ${f(H)}" width="${f(W*K)}" style="max-width:${f(W*K)}px" role="img" aria-label="${o.al}">${a.join('')}</svg>`;
+}
+
+const D=[
+{id:'f1',S:100,x0:-2000,x1:5600,z0:-2900,z1:700,m:[4,6,14,6],fmt:cm,al:'1:100 ölçekli kat planı: duvara asılı 15 basamaklı yüzer merdiven',build(c){
+ c.r(-1790,0,7190,290,'po');c.r(-1790,-2690,290,2690,'po');c.r(-1500,-2690,3500,290,'po');c.r(2900,-2690,2500,290,'po');
+ c.l(2000,-2400,2000,-1500,'v');c.arc(2000,-1500,900,2900,-2400,1,'th');
+ c.brk(5400,450,5400,-150);c.brk(5400,-2300,5400,-2800);
+ for(let i=0;i<15;i++)c.r(i*280,-1005,280,1000,i<7?'v':'v hd');
+ c.brk(1810,-1080,2110,80);
+ c.ci(140,-650,60,'st');c.l(140,-650,4060,-650,'th');c.pg([[4060,-650],[3900,-600],[3900,-700]],'st');
+ c.t(0,-1005,'16 R · 17,5/28 →',0,3.2,'start','sm');
+ c.sec(-600,-400,4900,-400,'A',0,-1);
+ c.sec(2030,-1250,2030,500,'B',-1,0);
+ c.nt(3000,145,3300,480,'Betonarme perde 25 cm');
+ c.dh([0,4200],-1005,9,['15 × 28 = 420']);
+ c.dv([-1005,-5],4200,5,['100']);
+ c.ti(1,'Kat planı','1:100');c.bar(500,4,'2 m');
+}},
+{id:'f2',S:50,x0:-800,x1:4900,z0:-700,z1:3200,m:[6,6,16,6],fmt:cm,al:'1:50 ölçekli kesit A-A: basamaklar duvar önünde açık rıhtlarla',build(c){
+ c.r(-800,0,5700,3200,'wv');
+ c.r(-800,-200,5700,200,'po');c.r(4200,2600,700,200,'po');
+ c.brk(4900,2850,4900,2550);
+ for(let i=0;i<15;i++){const top=(i+1)*175;c.r(i*280,top-60,280,60,'k wd');c.ci(i*280+70,top-30,10,'st');c.ci(i*280+210,top-30,10,'st')}
+ c.lvl(4300,0,'±0,00');c.lvl(4300,2800,'+2,80');
+ c.dh([0,280],-200,4);c.dh([0,4200],-200,9,['15 × 28 = 420']);
+ c.dv([0,175],0,-4,null,1);c.dv([0,2800],0,-9,['16 × 17,5 = 280']);
+ c.sec(2030,1700,2030,1100,'B',-1,0);
+ c.nt(3290,2070,3450,1450,'Ø20 çubuklar (kesitte nokta)');
+ c.nt(1300,850,1500,420,'Masif meşe basamak, 6 cm');
+ c.ti(2,'Kesit A-A','1:50');c.bar(250,4,'1 m');
+}},
+{id:'f3',S:20,x0:-700,x1:1150,z0:-420,z1:260,m:[6,8,16,6],fmt:cm,al:'1:20 ölçekli kesit B-B: çelik çubuk duvara ankrajlı, basamağın içinden geçiyor',build(c){
+ c.r(-270,-330,250,590,'cc');c.r(-290,-330,20,590,'pl');c.r(-20,-330,20,590,'pl');
+ [-290,0].forEach(x=>c.l(x,-330,x,260,'k'));[-270,-20].forEach(x=>c.l(x,-330,x,260,'v'));
+ c.brk(-310,260,20,260);c.brk(-310,-330,20,-330);
+ [95,-105,-255].forEach(z=>[-56,-234].forEach(x=>c.ci(x,z,6,'st')));
+ c.r(5,-235,1000,60,'v');
+ c.r(5,-60,1000,60,'k wd');
+ c.r(-220,-42,220,24,'ep');c.r(5,-41,705,22,'ep');
+ c.r(0,-60,5,60,'mj');
+ c.r(-215,-40,920,20,'st');
+ c.dh([-290,-270,-20,0],-330,4);
+ c.dh([-220,-20],0,-4,['20']);c.dh([5,705],0,-4,['70']);c.dh([5,1005],0,-9,['100']);
+ c.dv([-60,0],1005,4,['6']);c.dv([-175,0],1005,9,['17,5']);
+ c.ld(-10,200,-560,200,1);c.ld(-150,140,-560,110,2);c.ld(-234,95,-560,20,3);c.ld(-200,-42,-560,-70,4);
+ c.ld(300,-30,320,-117,5);c.ld(2,-55,130,-117,6);c.ld(800,-10,720,-117,7);c.ld(900,-205,900,-290,8);
+ c.ti(3,'Kesit B-B','1:20');c.bar(100,5,'50 cm');
+}},
+{id:'f4',S:5,x0:-380,x1:180,z0:-310,z1:170,m:[4,6,16,6],fmt:mmf,al:'1:5 ölçekli bağlantı detayı ve basamak kesiti C-C',build(c){
+ c.r(-270,-130,250,250,'cc');c.r(-290,-130,20,250,'pl');c.r(-20,-130,20,250,'pl');
+ [-290,0].forEach(x=>c.l(x,-130,x,120,'k'));[-270,-20].forEach(x=>c.l(x,-130,x,120,'v'));
+ c.brk(-310,120,20,120);c.brk(-310,-130,20,-130);
+ [45,-105].forEach(z=>[-55,-235].forEach(x=>c.ci(x,z,5,'st')));
+ c.r(5,-60,165,60,'wd');c.l(5,0,170,0,'k');c.l(5,-60,170,-60,'k');c.l(5,-60,5,0,'k');c.brk(170,15,170,-75);
+ c.r(-220,-42,220,24,'ep');c.pg([[-220,-42],[-227,-30],[-220,-18]],'ep');c.r(5,-41,165,22,'ep');
+ c.r(0,-60,5,60,'mj');
+ c.pg([[-212,-40],[170,-40],[170,-20],[-212,-20],[-215,-23],[-215,-37]],'st');
+ c.dh([-290,-270,-20,0,5],120,-4);c.dh([-220,-20],120,-9,['200']);
+ c.dv([-60,-40,-20,0],170,4);c.dv([-60,0],170,9,['60']);
+ c.sec(130,30,130,-90,'C',-1,0);
+ c.ld(-280,100,-345,95,1);c.ld(-160,-5,-345,-5,2);c.ld(-235,45,-345,45,3);c.ld(-222,-42,-345,-55,4);c.ld(-120,-41,-345,-105,5);
+ c.ld(60,-30,75,95,6);c.ld(2,-8,30,95,7);c.ld(110,-50,115,95,8);
+ const ox=-300,oz=-240;
+ c.r(ox,oz,280,60,'k we');
+ [70,210].forEach(u=>{c.ci(ox+u,oz+30,11,'ep');c.ci(ox+u,oz+30,10,'st')});
+ c.dh([ox,ox+70,ox+210,ox+280],oz,4);c.dh([ox,ox+280],oz,9,['280']);
+ c.dv([oz,oz+60],ox+280,4,['60']);
+ c.t(ox,oz+60,'Kesit C-C · 1:5',0,-2.2,'start','sm');
+ c.ti(4,'Bağlantı detayı','1:5');c.bar(20,5,'10 cm');
+}}
+];
+D.forEach(o=>{document.getElementById(o.id).innerHTML=mk(o)});
+}
+</script>
+</body>
+</html>
